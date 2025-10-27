@@ -1,0 +1,1 @@
+# GAN-model-training-for-FMRI-dataset
